@@ -59,11 +59,11 @@ Este portafolio reúne flujos multiagente con guardrails, productos de datos, in
 Cambios recientes en los repositorios públicos.
 
 <!--RECENT_ACTIVITY:start-->
-- **Push** · [translate-and-teach](https://github.com/cuauhtemocbe/translate-and-teach) · 2026-11-20
-- **Push** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) · 2026-11-20
-- **Push** · [dockyard2sail-py](https://github.com/cuauhtemocbe/dockyard2sail-py) · 2026-11-18
-- **Issue cerró** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [Keep the Models page link on https and stop answering 404 for the favicon](https://github.com/cuauhtemocbe/btc-predictor/issues/240) · 1 comentario · 2026-11-20
-- **PR integró** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [fix(api): Keep the Models link on https and answer the favicon](https://github.com/cuauhtemocbe/btc-predictor/pull/241) · 2026-11-20
+- **Push** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) · 2026-11-22
+- **PR integró** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [feat(spike): Validate trend-following rules with walk-forward, fees and deflated Sharpe (#181)](https://github.com/cuauhtemocbe/btc-predictor/pull/246) · 2026-11-22
+- **Issue cerró** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [Spike: validate trend-following rules with walk-forward, fees and deflated Sharpe](https://github.com/cuauhtemocbe/btc-predictor/issues/181) · 1 comentario · 2026-11-22
+- **PR abrió** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [feat(spike): Validate trend-following rules with walk-forward, fees and deflated Sharpe (#181)](https://github.com/cuauhtemocbe/btc-predictor/pull/246) · 2026-11-22
+- **PR integró** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [docs(strategy): Define how the project makes money in v1, v2 and v3 (#186)](https://github.com/cuauhtemocbe/btc-predictor/pull/245) · 2026-11-22
 <!--RECENT_ACTIVITY:end-->
 
 ---
