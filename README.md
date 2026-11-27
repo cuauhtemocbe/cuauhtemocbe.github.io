@@ -59,11 +59,11 @@ Este portafolio reúne flujos multiagente con guardrails, productos de datos, in
 Cambios recientes en los repositorios públicos.
 
 <!--RECENT_ACTIVITY:start-->
+- **Push** · [dockyard2sail-py](https://github.com/cuauhtemocbe/dockyard2sail-py) · 2026-11-25
 - **Push** · [DataScience-Docker](https://github.com/cuauhtemocbe/DataScience-Docker) · 2026-11-25
 - **Push** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) · 2026-11-22
 - **PR integró** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [feat(spike): Validate trend-following rules with walk-forward, fees and deflated Sharpe (#181)](https://github.com/cuauhtemocbe/btc-predictor/pull/246) · 2026-11-22
 - **Issue cerró** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [Spike: validate trend-following rules with walk-forward, fees and deflated Sharpe](https://github.com/cuauhtemocbe/btc-predictor/issues/181) · 1 comentario · 2026-11-22
-- **PR abrió** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [feat(spike): Validate trend-following rules with walk-forward, fees and deflated Sharpe (#181)](https://github.com/cuauhtemocbe/btc-predictor/pull/246) · 2026-11-22
 <!--RECENT_ACTIVITY:end-->
 
 ---
