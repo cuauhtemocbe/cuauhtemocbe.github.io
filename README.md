@@ -59,11 +59,11 @@ Este portafolio reúne flujos multiagente con guardrails, productos de datos, in
 Cambios recientes en los repositorios públicos.
 
 <!--RECENT_ACTIVITY:start-->
-- **Push** · [translate-and-teach](https://github.com/cuauhtemocbe/translate-and-teach) · 2026-11-29
-- **Push** · [AvocadoDash](https://github.com/cuauhtemocbe/AvocadoDash) · 2026-11-29
-- **Push** · [audio-sync-app](https://github.com/cuauhtemocbe/audio-sync-app) · 2026-11-27
-- **PR integró** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [fix(docker): Patch libzstd1 in the production images (CVE-2026-124851)](https://github.com/cuauhtemocbe/btc-predictor/pull/249) · 2026-11-29
-- **PR abrió** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [fix(docker): Patch libzstd1 in the production images (CVE-2026-124851)](https://github.com/cuauhtemocbe/btc-predictor/pull/249) · 2026-11-29
+- **Push** · [dockyard2sail-ts](https://github.com/cuauhtemocbe/dockyard2sail-ts) · 2026-12-01
+- **Push** · [homicides-rate-visualizer](https://github.com/cuauhtemocbe/homicides-rate-visualizer) · 2026-12-01
+- **Push** · [audio-sync-app](https://github.com/cuauhtemocbe/audio-sync-app) · 2026-12-01
+- **Push** · [translate-and-teach](https://github.com/cuauhtemocbe/translate-and-teach) · 2026-12-01
+- **Push** · [agentic-evals](https://github.com/cuauhtemocbe/agentic-evals) · 2026-12-01
 <!--RECENT_ACTIVITY:end-->
 
 ---
