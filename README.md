@@ -60,10 +60,10 @@ Cambios recientes en los repositorios públicos.
 
 <!--RECENT_ACTIVITY:start-->
 - **Push** · [dockyard2sail-ts](https://github.com/cuauhtemocbe/dockyard2sail-ts) · 2026-12-01
-- **Push** · [homicides-rate-visualizer](https://github.com/cuauhtemocbe/homicides-rate-visualizer) · 2026-12-01
-- **Push** · [audio-sync-app](https://github.com/cuauhtemocbe/audio-sync-app) · 2026-12-01
 - **Push** · [translate-and-teach](https://github.com/cuauhtemocbe/translate-and-teach) · 2026-12-01
-- **Push** · [agentic-evals](https://github.com/cuauhtemocbe/agentic-evals) · 2026-12-01
+- **Push** · [audio-sync-app](https://github.com/cuauhtemocbe/audio-sync-app) · 2026-12-01
+- **Push** · [DataScience-Docker](https://github.com/cuauhtemocbe/DataScience-Docker) · 2026-12-01
+- **Push** · [homicides-rate-visualizer](https://github.com/cuauhtemocbe/homicides-rate-visualizer) · 2026-12-01
 <!--RECENT_ACTIVITY:end-->
 
 ---
