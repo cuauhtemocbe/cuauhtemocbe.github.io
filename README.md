@@ -59,11 +59,11 @@ Este portafolio reúne flujos multiagente con guardrails, productos de datos, in
 Cambios recientes en los repositorios públicos.
 
 <!--RECENT_ACTIVITY:start-->
+- **Push** · [audio-sync-app](https://github.com/cuauhtemocbe/audio-sync-app) · 2026-12-11
 - **Push** · [Diplomado-Ciencia-Datos](https://github.com/cuauhtemocbe/Diplomado-Ciencia-Datos) · 2026-12-05
 - **Push** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) · 2026-12-05
 - **Push** · [pixel-vibe](https://github.com/cuauhtemocbe/pixel-vibe) · 2026-12-05
 - **Push** · [AvocadoDash](https://github.com/cuauhtemocbe/AvocadoDash) · 2026-12-06
-- **Push** · [dockyard2sail-ts](https://github.com/cuauhtemocbe/dockyard2sail-ts) · 2026-12-06
 <!--RECENT_ACTIVITY:end-->
 
 ---
