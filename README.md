@@ -59,11 +59,11 @@ Este portafolio reúne flujos multiagente con guardrails, productos de datos, in
 Cambios recientes en los repositorios públicos.
 
 <!--RECENT_ACTIVITY:start-->
-- **Push** · [AvocadoDash](https://github.com/cuauhtemocbe/AvocadoDash) · 2026-12-13
-- **Push** · [Diplomado-Ciencia-Datos](https://github.com/cuauhtemocbe/Diplomado-Ciencia-Datos) · 2026-12-13
-- **Push** · [audio-sync-app](https://github.com/cuauhtemocbe/audio-sync-app) · 2026-12-11
-- **Push** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) · 2026-12-05
-- **Push** · [pixel-vibe](https://github.com/cuauhtemocbe/pixel-vibe) · 2026-12-05
+- **PR integró** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [fix(docker): Patch glibc in the production images (CVE-2026-136270)](https://github.com/cuauhtemocbe/btc-predictor/pull/255) · 2026-12-15
+- **PR abrió** · [btc-predictor](https://github.com/cuauhtemocbe/btc-predictor) — [fix(docker): Patch glibc in the production images (CVE-2026-136270)](https://github.com/cuauhtemocbe/btc-predictor/pull/255) · 2026-12-15
+- **PR integró** · [translate-and-teach](https://github.com/cuauhtemocbe/translate-and-teach) — [fix(docker): Patch busybox CVE-2026-140044 and openssl CVE-2026-107494](https://github.com/cuauhtemocbe/translate-and-teach/pull/77) · 2026-12-15
+- **PR abrió** · [translate-and-teach](https://github.com/cuauhtemocbe/translate-and-teach) — [fix(docker): Patch busybox CVE-2026-140044 and openssl CVE-2026-107494](https://github.com/cuauhtemocbe/translate-and-teach/pull/77) · 2026-12-15
+- **PR integró** · [dockyard2sail-py](https://github.com/cuauhtemocbe/dockyard2sail-py) — [fix(docker): Patch glibc and drop pip to fix the Trivy image scan](https://github.com/cuauhtemocbe/dockyard2sail-py/pull/80) · 2026-12-15
 <!--RECENT_ACTIVITY:end-->
 
 ---
