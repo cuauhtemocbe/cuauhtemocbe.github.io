@@ -59,11 +59,11 @@ Este portafolio reúne flujos multiagente con guardrails, productos de datos, in
 Cambios recientes en los repositorios públicos.
 
 <!--RECENT_ACTIVITY:start-->
-- **Push** · [dockyard2sail-py](https://github.com/cuauhtemocbe/dockyard2sail-py) · 2026-12-17
+- **Push** · [audio-sync-app](https://github.com/cuauhtemocbe/audio-sync-app) · 2026-12-18
 - **Push** · [dockyard2sail-ts](https://github.com/cuauhtemocbe/dockyard2sail-ts) · 2026-12-17
-- **PR abrió** · [homicides-rate-visualizer](https://github.com/cuauhtemocbe/homicides-rate-visualizer) — [test: make OdometerValue and ComparisonChart tests robust to jsdom 31 and recharts 3.11.3](https://github.com/cuauhtemocbe/homicides-rate-visualizer/pull/94) · 2026-12-17
-- **Push** · [AvocadoDash](https://github.com/cuauhtemocbe/AvocadoDash) · 2026-12-17
-- **PR cerró** · [AvocadoDash](https://github.com/cuauhtemocbe/AvocadoDash) — [fix(docker): Upgrade openssl packages in the production image](https://github.com/cuauhtemocbe/AvocadoDash/pull/113) · 1 comentario · 2026-12-05
+- **Push** · [Diplomado-Ciencia-Datos](https://github.com/cuauhtemocbe/Diplomado-Ciencia-Datos) · 2026-12-17
+- **Issue abrió** · [reel-forge-ts](https://github.com/cuauhtemocbe/reel-forge-ts) — [Sonar Quality Gate en ERROR: 6 violaciones nuevas (y cobertura de código nuevo en 26.1%)](https://github.com/cuauhtemocbe/reel-forge-ts/issues/21) · 1 comentario · 2026-12-18
+- **Issue etiquetó** · [reel-forge-ts](https://github.com/cuauhtemocbe/reel-forge-ts) — [Sonar Quality Gate en ERROR: 6 violaciones nuevas (y cobertura de código nuevo en 26.1%)](https://github.com/cuauhtemocbe/reel-forge-ts/issues/21) · 1 comentario · 2026-12-18
 <!--RECENT_ACTIVITY:end-->
 
 ---
